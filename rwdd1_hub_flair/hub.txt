@@ -1,0 +1,6 @@
+hub Rwdd1_mouse_brain
+shortLabel Rwdd1 young vs old
+longLabel SQANTI-browser: Rwdd1 locus, FLAIR merged (per-sample FL), 5 young and 4 old mouse brains
+genomesFile genomes.txt
+email sqanti3_user@users.noreply.github.com
+descriptionUrl README.md
